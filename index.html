@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>DivvaCodes — Where imagination meets code.</title>
+    <meta name="description" content="An interactive 3D flower by DivvaCodes. Where imagination meets code." />
+    <meta name="theme-color" content="#05040a" />
+    <meta property="og:title" content="DivvaCodes" />
+    <meta property="og:description" content="Where imagination meets code." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <canvas id="scene" role="img" aria-label="A 3D flower slowly growing and blooming"></canvas>
+
+    <div class="fallback" id="fallback" aria-hidden="true">
+      <div class="fb-stem"></div>
+      <div class="fb-bloom">
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span>
+        <i></i>
+      </div>
+    </div>
+
+    <main class="ui">
+      <header class="top">
+        <button class="skip" id="skip" type="button">Skip</button>
+        <button class="glass icon sound" id="sound" type="button" aria-label="Turn sound on" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" />
+            <path class="waves" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" />
+            <path class="slash" d="M16 9.5l5 5M21 9.5l-5 5" />
+          </svg>
+        </button>
+        <p class="tagline" id="tagline">Where imagination meets code.</p>
+      </header>
+
+      <section class="finale">
+        <p class="final" id="final">Something beautiful gets compiled. 🌸</p>
+        <p class="hint" id="hint">Touch the flower</p>
+        <button class="glass" id="replay" type="button">Bloom again</button>
+      </section>
+
+      <footer class="foot">Created with creativity by DivvaCodes.</footer>
+    </main>
+
+    <noscript><p class="noscript">DivvaCodes — Where imagination meets code.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
