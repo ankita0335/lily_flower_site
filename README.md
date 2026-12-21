@@ -33,15 +33,6 @@ Deploy only the built `dist/` output, or connect the private repo to a host (the
 - Vercel / Netlify / Cloudflare Pages: import the private GitHub repo, build command `npm run build`, output directory `dist`.
 - Or upload manually: `npm run build`, then drag the `dist` folder into Netlify Drop, or run `npx vercel --prod` / `npx wrangler pages deploy dist`.
 
-## Keep the repo private
-
-1. On GitHub, create the repo with visibility Private (Settings > General > Danger Zone > Change visibility if needed).
-2. Never link the repo from the site (none is linked now).
-3. `.gitignore` excludes `.env*`, `dist`, `node_modules`, `*.map`. Do not commit secrets.
-4. Source maps are disabled in `vite.config.js`.
-
-Note: any JavaScript that runs in a browser can be downloaded by visitors. The build is minified, but this is not secrecy. Put anything truly confidential (algorithms, keys) on a server/API and call it from the site. This project has no such logic.
-
 ## Interaction
 
 - Move the mouse or drag a finger to rotate and parallax.
